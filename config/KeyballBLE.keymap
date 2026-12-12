@@ -523,7 +523,7 @@
             bindings = <
 &none  &none  &none  &none                &none                                                          &kp LC(NUMBER_1)  &none             &none                        &none              &kp LC(NUMBER_4)
 &none  &none  &none  &none                &none                &none                    &kp PRINTSCREEN  &kp LG(UP_ARROW)  &kp LG(LEFT)      &none                        &kp LG(RIGHT)      &kp LG(NUMBER_1)
-&none  &none  &none  &none                &none                &none                    &kp LG(E)        &kp LA(LC(S))     &kp LC(LG(LEFT))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(RIGHT))  &kp LG(NUMBER_2)
+&none  &none  &none  &none                &none                &kp GRAVE                &kp LG(E)        &kp LA(LC(S))     &kp LC(LG(LEFT))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(RIGHT))  &kp LG(NUMBER_2)
 &none  &none  &none  &kp INTERNATIONAL_5  &kp INTERNATIONAL_4  &kp INTERNATIONAL_4      &kp LG(TAB)      &kp RA(ESCAPE)                                                                      &kp LG(NUMBER_3)
             >;
 
