@@ -464,10 +464,10 @@
     keymap {
         compatible = "zmk,keymap";
 
-        default_layer {
+        default_layer_windows {
             bindings = <
 &lt 7 Q              &kp W           &kp E      &kp R          &kp T                                                                   &kp Y                 &kp U    &kp I      &kp O    &lt 4 P
-&kp A                &kp S           &kp D      &lt 1 F        &kp G        &kp K_MUTE                               &kp SLASH         &kp H                 &lt 5 J  &lt 5 K    &kp L    &mt LEFT_ALT MINUS
+&kp A                &kp S           &kp D      &lt 1 F        &kp G        &kp C_MUTE                               &kp SLASH         &kp H                 &lt 5 J  &lt 5 K    &kp L    &mt LEFT_ALT MINUS
 &kp Z                &kp X           &kp C      &kp V          &kp B        &mt INTERNATIONAL_5 INTERNATIONAL_4      &kp SINGLE_QUOTE  &kp N                 &kp M    &kp COMMA  &kp DOT  &mt (RIGHT_SHIFT) LS(EQUAL)
 &mt LEFT_CONTROL F4  &kp LEFT_ARROW  &kp RIGHT  &kp BACKSPACE  &lt 2 SPACE  &kp DELETE                               &lt 3 TAB         &mt LEFT_SHIFT ENTER                               &mt (LEFT_CONTROL) LS(SLASH)
             >;
@@ -477,10 +477,10 @@
 
         FUNCTION {
             bindings = <
-&kp ESCAPE  &kp LS(TAB)  &kp LS(LC(SEMI))  &kp LC(L)          &kp LC(E)                                                &kp F7  &kp F8  &kp F9  &kp F10  &none
-&none       &none        &none             &kp LS(LC(COMMA))  &kp LS(LC(PERIOD))  &kp C_MUTE      &kp INTERNATIONAL_4  &kp F4  &kp F5  &kp F6  &kp F11  &none
-&none       &none        &none             &none              &none               &kp UP          &kp INTERNATIONAL_5  &kp F1  &kp F2  &kp F3  &kp F12  &none
-&none       &none        &none             &kp LEFT_ARROW     &kp DOWN_ARROW      &kp RIGHT       &trans               &trans                           &none
+&kp ESCAPE  &kp LS(TAB)  &kp LS(LC(SEMI))  &kp LC(L)          &kp LC(E)                                       &kp F12  &kp F7  &kp F8  &kp F9  &none
+&none       &none        &none             &kp LS(LC(COMMA))  &kp LS(LC(PERIOD))  &kp C_MUTE      &kp ESCAPE  &kp F11  &kp F4  &kp F5  &kp F6  &none
+&none       &none        &none             &none              &none               &kp UP          &kp F4      &kp F10  &kp F1  &kp F2  &kp F3  &none
+&none       &none        &none             &kp LEFT_ARROW     &kp DOWN_ARROW      &kp RIGHT       &trans      &trans                           &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
@@ -521,10 +521,10 @@
 
         SCROLL {
             bindings = <
-&none  &none  &none  &none                &none                                                          &kp LC(NUMBER_1)  &none             &none                        &none              &kp LC(NUMBER_4)
-&none  &none  &none  &none                &none                &none                    &kp PRINTSCREEN  &kp LG(UP_ARROW)  &kp LG(LEFT)      &none                        &kp LG(RIGHT)      &kp LG(NUMBER_1)
-&none  &none  &none  &none                &none                &kp GRAVE                &kp LG(E)        &kp LA(LC(S))     &kp LC(LG(LEFT))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(RIGHT))  &kp LG(NUMBER_2)
-&none  &none  &none  &kp INTERNATIONAL_5  &kp INTERNATIONAL_4  &kp INTERNATIONAL_4      &kp LG(TAB)      &kp RA(ESCAPE)                                                                      &kp LG(NUMBER_3)
+&none  &none  &none  &none             &none                                                &kp LC(NUMBER_1)  &none             &none                        &none              &kp LC(NUMBER_4)
+&none  &none  &none  &none             &none                &none          &kp PRINTSCREEN  &kp LG(UP_ARROW)  &kp LG(LEFT)      &none                        &kp LG(RIGHT)      &kp LG(NUMBER_1)
+&none  &none  &none  &none             &none                &kp GRAVE      &kp LG(E)        &kp LA(LC(S))     &kp LC(LG(LEFT))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(RIGHT))  &kp LG(NUMBER_2)
+&none  &none  &none  &kp INT_MUHENKAN  &kp INTERNATIONAL_4  &kp F7         &kp LG(TAB)      &kp RA(ESCAPE)                                                                      &kp LG(NUMBER_3)
             >;
 
             sensor-bindings = <&inc_dec_kp LA(PAGE_DOWN) LA(PAGE_UP)>;
@@ -550,15 +550,26 @@
             sensor-bindings = <&ROTATE MOVE_X(10) MOVE_X(-10)>;
         };
 
-        Mac {
+        default_layer_mac {
             bindings = <
-&lt 7 Q              &kp W           &kp E      &kp R          &kp T                                           &kp Y                 &kp U    &kp I      &kp O    &lt 4 P
-&kp A                &kp S           &kp D      &lt 0 F        &kp G        &kp K_MUTE       &kp SLASH         &kp H                 &lt 5 J  &lt 5 K    &kp L    &mt LEFT_ALT MINUS
-&kp Z                &kp X           &kp C      &kp V          &kp B        &lt 1 GRAVE      &kp SINGLE_QUOTE  &kp N                 &kp M    &kp COMMA  &kp DOT  &mt (RIGHT_SHIFT) LS(EQUAL)
-&mt LEFT_CONTROL F4  &kp LEFT_ARROW  &kp RIGHT  &kp BACKSPACE  &lt 2 SPACE  &kp DELETE       &lt 3 TAB         &mt LEFT_SHIFT ENTER                               &mt (LEFT_CONTROL) LS(SLASH)
+&lt 7 Q              &kp W           &kp E      &kp R          &kp T                                                    &kp Y                 &kp U    &kp I      &kp O    &lt 4 P
+&kp A                &kp S           &kp D      &lt 1 F        &kp G        &kp C_MUTE                &kp SLASH         &kp H                 &lt 9 J  &lt 9 K    &kp L    &mt LEFT_ALT MINUS
+&kp Z                &kp X           &kp C      &kp V          &kp B        &mt LANG2 LANGUAGE_1      &kp SINGLE_QUOTE  &kp N                 &kp M    &kp COMMA  &kp DOT  &mt (RIGHT_SHIFT) LS(EQUAL)
+&mt LEFT_CONTROL F4  &kp LEFT_ARROW  &kp RIGHT  &kp BACKSPACE  &lt 2 SPACE  &kp DELETE                &lt 3 TAB         &mt LEFT_SHIFT ENTER                               &mt (LEFT_CONTROL) LS(SLASH)
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
+        };
+
+        scroll_layer_mac {
+            bindings = <
+&none  &none  &none  &none           &none                                           &kp LC(NUMBER_1)  &none             &none                        &none              &kp LC(NUMBER_4)
+&none  &none  &none  &none           &none           &none          &kp PRINTSCREEN  &kp LG(UP_ARROW)  &kp LG(LEFT)      &none                        &kp LG(RIGHT)      &kp LG(NUMBER_1)
+&none  &none  &none  &none           &none           &kp GRAVE      &kp LG(E)        &kp LA(LC(S))     &kp LC(LG(LEFT))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(RIGHT))  &kp LG(NUMBER_2)
+&none  &none  &none  &kp LANGUAGE_2  &kp LANGUAGE_1  &kp F7         &kp LG(TAB)      &kp RA(ESCAPE)                                                                      &kp LG(NUMBER_3)
+            >;
+
+            sensor-bindings = <&inc_dec_kp (LA(PAGE_DOWN)) LA(PAGE_UP)>;
         };
     };
 };
