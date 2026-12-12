@@ -240,7 +240,7 @@
         in: in {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(T) &kp P &kp NUMBER_3 &kp NUMBER_3 &kp NUMBER_3 &kp NUMBER_4 &kp NUMBER_4 &kp NUMBER_4>;
+            bindings = <&kp K &kp U &kp R &kp O &kp I &kp R &kp O &kp N &kp O &kp U &kp P &kp A &kp R &kp U &kp P>;
             label = "IN";
         };
 
