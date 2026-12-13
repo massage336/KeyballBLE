@@ -440,22 +440,22 @@
             label = "ID";
         };
 
-　　　　　win_mode: win_mode {
-   　　　　　　 compatible = "zmk,behavior-macro";
-  　　　　　　  #binding-cells = <0>;
-　　　　　　    wait-ms = <50>;
-　　　　　　    tap-ms = <50>;
-　　　　　　    bindings = <&bt BT_SEL 0 &to 0>;
-　　　　　  　  label = "WIN_MODE";
-　　　　　};
+win_mode: win_mode {
+    compatible = "zmk,behavior-macro";
+    #binding-cells = <0>;
+    wait-ms = <50>;
+    tap-ms = <50>;
+    bindings = <&bt BT_SEL 0 &to 0>;
+    label = "WIN_MODE";
+};
 
-　　　　　　mac_mode: mac_mode {
-  　　　　　　  compatible = "zmk,behavior-macro";
-　　　　　　    #binding-cells = <0>;
-　　　　　　    wait-ms = <50>;
-　　　　　　    tap-ms = <50>;
-　　　　　　    bindings = <&bt BT_SEL 1 &to 0 &tog 1>;
-　　　　　　    label = "MAC_MODE";
+mac_mode: mac_mode {
+    compatible = "zmk,behavior-macro";
+    #binding-cells = <0>;
+    wait-ms = <50>;
+    tap-ms = <50>;
+    bindings = <&bt BT_SEL 1 &to 0 &tog 1>;
+    label = "MAC_MODE";
 　　    };
 　　　};
 
