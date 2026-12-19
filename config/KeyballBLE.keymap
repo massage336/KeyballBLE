@@ -495,8 +495,8 @@
 
         default_layer_mac {
             bindings = <
-&trans                    &trans  &trans  &trans  &trans                                              &trans  &trans   &trans   &trans  &trans
-&trans                    &trans  &trans  &trans  &trans       &trans                         &trans  &trans  &lt 7 J  &lt 7 K  &trans  &trans
+&trans                    &trans  &trans  &trans  &trans                                              &trans  &trans   &trans   &trans  &lt 5 P
+&trans                    &trans  &trans  &trans  &trans       &to 9                          &trans  &trans  &lt 7 J  &lt 7 K  &trans  &trans
 &trans                    &trans  &trans  &trans  &trans       &mt LANGUAGE_2 LANGUAGE_1      &trans  &trans  &trans   &trans   &trans  &trans
 &mt (LEFT_CONTROL) LC(Y)  &trans  &trans  &trans  &lt 4 SPACE  &trans                         &trans  &trans                            &trans
             >;
@@ -582,7 +582,7 @@
         davinci {
             bindings = <
 &kp A      &kp T                      &kp B              &kp LA(LC(Y))  &kp LA(Y)                                 &trans  &trans  &trans        &trans  &trans
-&trans     &kp LS(LC(RIGHT_BRACKET))  &kp LS(BACKSPACE)  &kp LC(B)      &kp Y           &trans            &trans  &trans  &trans  &none         &trans  &trans
+&trans     &kp LS(LC(RIGHT_BRACKET))  &kp LS(BACKSPACE)  &kp LC(B)      &kp Y           &to 1             &trans  &trans  &trans  &none         &trans  &trans
 &kp F9     &kp F10                    &kp F11            &kp F12        &kp M           &kp UP_ARROW      &trans  &trans  &trans  &kp LEFT_ALT  &trans  &trans
 &kp LS(Z)  &trans                     &kp LG(T)          &kp LEFT       &kp DOWN_ARROW  &kp RIGHT         &trans  &trans                                &trans
             >;
