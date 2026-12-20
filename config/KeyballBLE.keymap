@@ -484,10 +484,10 @@
 
         default_layer_windows {
             bindings = <
-&lt 8 Q              &kp W           &kp E      &kp R          &kp T                                                                   &kp Y                 &kp U    &kp I      &kp O    &lt 5 P
-&kp A                &kp S           &kp D      &lt 2 F        &kp G        &kp C_MUTE                               &kp SLASH         &kp H                 &lt 6 J  &lt 6 K    &kp L    &mt LEFT_ALT MINUS
-&kp Z                &kp X           &kp C      &kp V          &kp B        &mt INTERNATIONAL_5 INTERNATIONAL_4      &kp SINGLE_QUOTE  &kp N                 &kp M    &kp COMMA  &kp DOT  &mt (RIGHT_SHIFT) LS(EQUAL)
-&mt LEFT_CONTROL F4  &kp LEFT_ARROW  &kp RIGHT  &kp BACKSPACE  &lt 3 SPACE  &kp DELETE                               &lt 4 TAB         &mt LEFT_SHIFT ENTER                               &mt (LEFT_CONTROL) LS(SLASH)
+&lt 8 Q              &kp W           &kp E      &kp R          &kp T                                                                   &kp Y                 &kp U    &kp I      &kp O              &lt 5 P
+&kp A                &kp S           &kp D      &lt 2 F        &kp G        &kp C_MUTE                               &kp SLASH         &kp H                 &lt 6 J  &lt 6 K    &kp L              &mt LEFT_ALT MINUS
+&mt LEFT_SHIFT Z     &mt LEFT_ALT X  &kp C      &kp V          &kp B        &mt INTERNATIONAL_5 INTERNATIONAL_4      &kp SINGLE_QUOTE  &kp N                 &kp M    &kp COMMA  &mt RIGHT_ALT DOT  &mt (RIGHT_SHIFT) LS(EQUAL)
+&mt LEFT_CONTROL F4  &kp LEFT_ARROW  &kp RIGHT  &kp BACKSPACE  &lt 3 SPACE  &kp DELETE                               &lt 4 TAB         &mt LEFT_SHIFT ENTER                                         &mt (LEFT_CONTROL) LS(SLASH)
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
@@ -496,7 +496,7 @@
         default_layer_mac {
             bindings = <
 &trans                    &trans  &trans  &trans  &trans                                              &trans  &trans   &trans   &trans  &lt 5 P
-&trans                    &trans  &trans  &trans  &trans       &to 10                         &trans  &trans  &lt 7 J  &lt 7 K  &trans  &trans
+&trans                    &trans  &trans  &trans  &trans       &kp C_MUTE                     &trans  &trans  &lt 7 J  &lt 7 K  &trans  &trans
 &trans                    &trans  &trans  &trans  &trans       &mt LANGUAGE_2 LANGUAGE_1      &trans  &trans  &trans   &trans   &trans  &trans
 &mt (LEFT_CONTROL) LC(Y)  &trans  &trans  &trans  &lt 4 SPACE  &trans                         &trans  &trans                            &trans
             >;
@@ -548,10 +548,10 @@
 
         SCROLL_layer_windows {
             bindings = <
-&none  &none  &none  &none             &none                                                &kp LC(NUMBER_1)  &none             &none                        &none              &kp LC(NUMBER_4)
-&none  &none  &none  &none             &none                &none          &kp PRINTSCREEN  &kp LG(UP_ARROW)  &kp LG(LEFT)      &none                        &kp LG(RIGHT)      &kp LG(NUMBER_1)
-&none  &none  &none  &none             &none                &kp GRAVE      &kp LG(E)        &kp LA(LC(S))     &kp LC(LG(LEFT))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(RIGHT))  &kp LG(NUMBER_2)
-&none  &none  &none  &kp INT_MUHENKAN  &kp INTERNATIONAL_4  &kp F7         &kp LG(TAB)      &kp RA(ESCAPE)                                                                      &kp LG(NUMBER_3)
+&none  &none  &none  &none     &none                                              &kp LC(NUMBER_1)  &kp INTERNATIONAL_4  &kp GRAVE                    &kp INTERNATIONAL_5  &kp LC(NUMBER_4)
+&none  &none  &none  &none     &none           &none             &kp PRINTSCREEN  &kp LG(UP_ARROW)  &kp LG(LEFT)         &none                        &kp LG(RIGHT)        &kp LG(NUMBER_1)
+&none  &none  &none  &none     &none           &kp UP_ARROW      &kp LG(E)        &kp LA(LC(S))     &kp LC(LG(LEFT))     &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(RIGHT))    &kp LG(NUMBER_2)
+&none  &none  &none  &kp LEFT  &kp DOWN_ARROW  &kp RIGHT         &kp LG(TAB)      &kp RA(ESCAPE)                                                                           &kp LG(NUMBER_3)
             >;
 
             sensor-bindings = <&inc_dec_kp LA(PAGE_DOWN) LA(PAGE_UP)>;
@@ -559,10 +559,10 @@
 
         scroll_layer_mac {
             bindings = <
-&none  &none  &none  &none           &none                                                &kp LC(M)             &none                 &none                        &none                  &kp LC(NUMBER_4)
-&none  &none  &none  &none           &none           &none          &kp LS(LC(NUMBER_4))  &kp LC(LA(UP_ARROW))  &kp LC(LA(LEFT))      &none                        &kp LC(LA(RIGHT))      &kp LG(NUMBER_1)
-&none  &none  &none  &none           &none           &kp GRAVE      &kp LC(LS(N5))        &kp LC(H)             &kp LC(LG(LA(LEFT)))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(LA(RIGHT)))  &kp LG(NUMBER_2)
-&none  &none  &none  &kp LANGUAGE_2  &kp LANGUAGE_1  &kp F7         &kp LG(TAB)           &kp LC(TAB)                                                                                     &kp LG(NUMBER_3)
+&kp A   &kp T                      &kp B              &kp LA(LC(Y))  &kp LA(Y)                                          &kp LC(M)             &kp LANGUAGE_1        &kp LEFT_ALT                 &kp LANGUAGE_2         &kp LC(NUMBER_4)
+&none   &kp LS(LC(RIGHT_BRACKET))  &kp LS(BACKSPACE)  &kp LC(B)      &kp Y      &none             &kp LS(LC(NUMBER_4))  &kp LC(LA(UP_ARROW))  &kp LC(LA(LEFT))      &none                        &kp LC(LA(RIGHT))      &kp LC(NUMBER_1)
+&kp F9  &kp F10                    &kp F11            &kp F12        &kp M      &kp UP_ARROW      &kp LC(LS(N5))        &kp LC(H)             &kp LC(LG(LA(LEFT)))  &mt (LEFT_CONTROL) LG(DOWN)  &kp LG(LC(LA(RIGHT)))  &mt (RIGHT_SHIFT) LC(NUMBER_2)
+&none   &none                      &kp LG(T)          &kp LEFT       &kp DOWN   &kp RIGHT         &kp LG(TAB)           &kp LC(TAB)                                                                                     &mt (RIGHT_CONTROL) LC(NUMBER_3)
             >;
 
             sensor-bindings = <&inc_dec_kp (LA(PAGE_DOWN)) LA(PAGE_UP)>;
