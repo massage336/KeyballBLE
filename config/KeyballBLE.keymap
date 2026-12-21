@@ -484,7 +484,7 @@
 
         default_layer_windows {
             bindings = <
-&lt 8 Q              &kp W           &kp E      &kp R                  &kp T                                                                   &kp Y                 &kp U                  &kp I      &kp O              &lt 5 P
+&lt 8 Q              &kp W           &kp E      &kp R                  &kp T                                                                   &kp Y                 &kp U                  &kp I      &kp O              &mt LEFT_COMMAND P
 &kp A                &kp S           &lt 2 D    &mt INTERNATIONAL_5 F  &kp G        &kp C_MUTE                               &kp SLASH         &kp H                 &mt INTERNATIONAL_4 J  &lt 6 K    &kp L              &mt LEFT_ALT MINUS
 &mt LEFT_SHIFT Z     &mt LEFT_ALT X  &kp C      &kp V                  &kp B        &mt INTERNATIONAL_5 INTERNATIONAL_4      &kp SINGLE_QUOTE  &kp N                 &kp M                  &kp COMMA  &mt RIGHT_ALT DOT  &mt (RIGHT_SHIFT) LS(EQUAL)
 &mt LEFT_CONTROL F4  &kp LEFT_ARROW  &kp RIGHT  &kp BACKSPACE          &lt 3 SPACE  &kp DELETE                               &lt 4 TAB         &mt LEFT_SHIFT ENTER                                                       &mt (LEFT_CONTROL) LS(SLASH)
@@ -526,7 +526,7 @@
 
         symbol {
             bindings = <
-&kp LS(NUMBER_1)        &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(COMMA)      &kp LS(PERIOD)                                       &kp COMMA     &kp N7        &kp NUMBER_8  &kp N9        &kp LS(SEMI)
+&kp LS(NUMBER_1)        &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(COMMA)      &kp LS(PERIOD)                                       &kp COMMA     &kp N7        &kp NUMBER_8  &kp N9        &mt (LEFT_COMMAND) LS(SEMI)
 &kp LS(NUMBER_4)        &kp LS(NUMBER_6)  &kp LS(NUMBER_7)  &kp LS(NUMBER_8)   &kp LS(NUMBER_9)  &kp ESCAPE          &kp LS(MINUS)  &kp NUMBER_0  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &mt LEFT_ALT MINUS
 &mt LEFT_SHIFT INT_YEN  &kp RS(LBRC)      &kp LS(INT_YEN)   &kp RIGHT_BRACKET  &kp NUHS          &kp LS(INT_RO)      &kp PERCENT    &kp PERIOD    &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &mt (LEFT_SHIFT) LS(SINGLE_QUOTE)
 &kp LEFT_CONTROL        &kp SEMICOLON     &kp LEFT_BRACKET  &trans             &trans            &trans              &trans         &trans                                                  &mt LEFT_CONTROL SLASH
@@ -559,10 +559,10 @@
 
         scroll_layer_mac {
             bindings = <
-&kp A   &kp T                      &kp B              &kp LA(LC(Y))  &kp LA(Y)                                          &kp LC(M)             &kp LS(LG(TAB))                  &none                            &kp LG(TAB)                   &kp LC(NUMBER_1)
-&none   &kp LS(LC(RIGHT_BRACKET))  &kp LS(BACKSPACE)  &kp LC(B)      &kp Y      &none             &kp LS(LC(NUMBER_4))  &kp LC(LA(UP_ARROW))  &mt (LEFT_CONTROL) LC(LA(LEFT))  &none                            &mt (LEFT_ALT) LC(LA(RIGHT))  &kp LC(NUMBER_1)
-&kp F9  &kp F10                    &kp F11            &kp F12        &kp M      &kp UP_ARROW      &kp LC(LS(N5))        &kp LC(H)             &kp LG(LEFT)                     &mt (LEFT_CONTROL) LG(UP_ARROW)  &kp LG(RIGHT)                 &mt (RIGHT_SHIFT) LC(NUMBER_2)
-&none   &none                      &kp LG(T)          &kp LEFT       &kp DOWN   &kp RIGHT         &kp TAB               &kp LC(TAB)                                                                                                           &mt (RIGHT_CONTROL) LC(NUMBER_3)
+&kp A   &kp T                      &kp B              &kp LA(LC(Y))  &kp LA(Y)                                          &kp LC(SPACE)         &kp LS(LG(TAB))                  &none                            &kp LG(TAB)                   &mt (LEFT_COMMAND) LC(H)
+&none   &kp LS(LC(RIGHT_BRACKET))  &kp LS(BACKSPACE)  &kp LC(B)      &kp Y      &none             &kp LS(LC(NUMBER_4))  &kp LC(LA(UP_ARROW))  &mt (LEFT_CONTROL) LC(LA(LEFT))  &none                            &mt (LEFT_ALT) LC(LA(RIGHT))  &mt (LEFT_ALT) LC(M)
+&kp F9  &kp F10                    &kp F11            &kp F12        &kp M      &kp UP_ARROW      &kp LC(LS(N5))        &kp LC(T)             &kp LG(LEFT)                     &mt (LEFT_CONTROL) LG(UP_ARROW)  &kp LG(RIGHT)                 &mt (RIGHT_SHIFT) LC(W)
+&none   &none                      &kp LG(T)          &kp LEFT       &kp DOWN   &kp RIGHT         &kp TAB               &kp LC(TAB)                                                                                                           &mt (RIGHT_CONTROL) LC(Q)
             >;
 
             sensor-bindings = <&inc_dec_kp (LA(PAGE_DOWN)) LA(PAGE_UP)>;
